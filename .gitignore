@@ -1,0 +1,18 @@
+# Maven build output
+target/
+*.class
+ 
+# Eclipse
+.classpath
+.project
+.settings/
+ 
+# Spring Boot
+*.log
+ 
+# OS files
+.DS_Store
+Thumbs.db
+/.metadata/
+ 
+ 
